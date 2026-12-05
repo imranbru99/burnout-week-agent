@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 32" role="img" aria-label="Five day row with three amber marks">
+  <rect width="80" height="32" fill="#2a2825"/>
+  <rect x="4" y="8" width="12" height="16" fill="#e8a317"/>
+  <rect x="18" y="8" width="12" height="16" fill="#e8a317"/>
+  <rect x="32" y="8" width="12" height="16" fill="#f4efe6"/>
+  <rect x="46" y="8" width="12" height="16" fill="#e8a317"/>
+  <rect x="60" y="8" width="12" height="16" fill="#f4efe6"/>
+</svg>
