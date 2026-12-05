@@ -6,6 +6,19 @@ If the count is 3 or more, the week file says: The stop time you set was passed 
 
 The palette is charcoal and amber. A dark/light toggle is in the header. The week page is a five-cell row, Monday to Friday, with amber on the days marked yes.
 
+Website: https://imrandev.bd
+
+## Features
+
+- **Week row.** Monday to Friday in one strip. Amber when the day was past the stop time. Charcoal when it was not.
+- **Workload score.** A whole number from 1 to 10. The week average is kept to one decimal.
+- **Stop time.** A 24-hour clock you set, seeded at 18:00. Each day stores yes or no against that clock.
+- **LATE_DAYS.** A queue job. Run it with npm run jobs or the button on the admin desk.
+- **lateEnabled.** An install flag. Off means the job skips filing and leaves the stored week file where it is.
+- **CSV.** Download your workdays or, with permission, every desk. Weeks export as their own file.
+- **Roles.** ADMIN, STAFF, and USER. Staff cannot edit roles or delete accounts.
+- **Dark and light.** The same amber marks on charcoal or on warm paper. The choice stays in this browser.
+
 ## Stack
 
 Next.js 15 App Router, TypeScript, Tailwind CSS, ESLint, Prisma with SQLite at `prisma/dev.db`, bcryptjs passwords, and an httpOnly HS256 JWT in middleware. Roles are ADMIN, STAFF, and USER. Staff cannot edit roles or delete users; those refusals are in the server actions.
